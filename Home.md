@@ -1,6 +1,6 @@
 # Bulut Bilişim Nedir?
 
-Başka bir şirketin bilgisayarındaki depolama alanı veya CPU döngüleri gibi kaynakları kiralamayı sağlar. 
+Başka bir şirketin bilgisayarındaki depolama alanı veya CPU döngüleri gibi kaynakları kiralamayı sağlar. Başka bir deyişle programların veya verilerin çevrimiçi ortamda saklanması.
 
 _**Bulut Bilişim Avantajları**_
 1. Uygun maliyetlidir.
@@ -100,10 +100,42 @@ _Dosya Depolama_
 
 _Blok Depolama_
 
-> 
-                    
+> Dosyaları veri parçalarına böler ve her bloğu benzersiz bir adres altında ayrı ayrı depolar. Veri aktarımı sırasında şifreleme yaptığından dolayı verileri güvende tutar.
+
+_Nesne Depolama_
+
+> Belirli bir hesaplama düğümüne bağlanmaz.
+> Verileri karşı tarafa yüklemek, indirmek ve yönetmek için API kullanır.
+> Çalışan işletim sistemi ve veri tabanları için uygun değil.
+> Statik dosyaları ve nesneleri depolamak için kullanılır.
+
+_API_
+
+> Uygulama Programlama Ara yüzü, bir yazılımın başka bir yazılım üzerinde tanımlanmış işlevleri yapması.
+
+_Bulut Altyapısı Hizmetleri Sunan Şirketlerin Değerlendirilmesi_
+
+> [Bulut Altyapısı](https://www.gartner.com/reviews/market/public-cloud-iaas)
+
+_Genel Bulutun Geleceğine Dair "Gartner" Tarafından Yapılan Araştırma_
+
+> [Genel Bulut Geleceği](https://www.gartner.com/en/newsroom/press-releases/2022-04-19-gartner-forecasts-worldwide-public-cloud-end-user-spending-to-reach-nearly-500-billion-in-2022)
 
 
+> Bulutta Güvenlik    
+
+> "Cybersecurity Insiders" tarafından hazırlanan 2022 Bulut Güvenliği Raporu'na Aşağıdaki Link İle Ulaşabilirsiniz.
+
+> [Bulut Güvenliği Raporu](https://www.cybersecurity-insiders.com/portfolio/2022-cloud-security-report-check-point/)            
+
+> Genel olarak siber güvenlik uzmanlarının bulut güvenliği endişesi; veri kaybı ve sızıntısı olarak gözüküyor.
+
+_**Alınacak Önlemler Neler?**_
+
+1. Çok faktörlü kimlik doğrulama
+2. Bulut Dizini Hizmetleri ( Bulut ortamında kullanıcı profillerini ve bunlarla ilişkili kimlik bilgilerini ve parolaları yönetir.)
+3. Erişim İlkeleri Gözden Geçirilmeli
+4. Şifreleme
 
 
 

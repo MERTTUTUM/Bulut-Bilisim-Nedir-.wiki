@@ -26,7 +26,7 @@ _İşletme Giderleri(OpEx)_
 
 _**BULUT DAĞITIM MODELLERİ**_
 
-1. Genel Bulut( Public Cloud)
+1. Genel Bulut(Public Cloud)
  
 > En yaygın dağıtım modelidir.
 > Her şey bulut sağlayıcısının donanımı üzerinde çalıştırılır.

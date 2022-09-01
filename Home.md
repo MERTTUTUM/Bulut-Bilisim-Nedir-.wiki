@@ -137,6 +137,14 @@ _**Alınacak Önlemler Neler?**_
 3. Erişim İlkeleri Gözden Geçirilmeli
 4. Şifreleme
 
+_**BULUT STRATEJİLERİNDE REHBER ALINACAK NOKTALAR**_
+
+1. Altyapı ve iş yükleri.
+2. Yazılım lisanslama ve geliştirme platformları.
+3. Hız ve üretkenlik.
+4. Esneklik 
+5. Erişilebilirlik.
+6. Verimlilik.
 
 
 

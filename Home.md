@@ -111,7 +111,7 @@ _Nesne Depolama_
 
 _API_
 
-> Uygulama Programlama Ara yüzü, bir yazılımın başka bir yazılım üzerinde tanımlanmış işlevleri yapması.
+> Uygulama Programlama Ara Yüzü, bir yazılımın başka bir yazılım üzerinde tanımlanmış işlevleri yapması.
 
 _Bulut Altyapısı Hizmetleri Sunan Şirketlerin Değerlendirilmesi_
 

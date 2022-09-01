@@ -122,7 +122,7 @@ _Genel Bulutun Geleceğine Dair "Gartner" Tarafından Yapılan Araştırma_
 > [Genel Bulut Geleceği](https://www.gartner.com/en/newsroom/press-releases/2022-04-19-gartner-forecasts-worldwide-public-cloud-end-user-spending-to-reach-nearly-500-billion-in-2022)
 
 
-> Bulutta Güvenlik    
+**_ Bulutta Güvenlik  _**  
 
 > "Cybersecurity Insiders" tarafından hazırlanan 2022 Bulut Güvenliği Raporu'na Aşağıdaki Link İle Ulaşabilirsiniz.
 

@@ -121,6 +121,8 @@ _Genel Bulutun Geleceğine Dair "Gartner" Tarafından Yapılan Araştırma_
 
 > [Genel Bulut Geleceği](https://www.gartner.com/en/newsroom/press-releases/2022-04-19-gartner-forecasts-worldwide-public-cloud-end-user-spending-to-reach-nearly-500-billion-in-2022)
 
+> Bulut Bilişim Pazarı Geleceği
+
 [Bulut Bilişim Pazarı'nın Geleceği İle İlgili Rapor](https://www.marketsandmarkets.com/Market-Reports/cloud-computing-market-234.html)
 
 

@@ -125,6 +125,9 @@ _Bulut Bilişim Pazarı Geleceği_
 
 > [Bulut Bilişim Pazarı'nın Geleceği İle İlgili Rapor](https://www.marketsandmarkets.com/Market-Reports/cloud-computing-market-234.html)
 
+_Bulut Bilişim Trendleri_
+
+> [Bulut Bilişim Trendleri ile ilgili 2022 rapor](https://www.flexera.com/blog/cloud/cloud-computing-trends-2022-state-of-the-cloud-report/)
 
 _**BULUTTA GÜVENLİK**_
 

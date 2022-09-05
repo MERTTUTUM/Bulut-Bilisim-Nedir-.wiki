@@ -129,6 +129,10 @@ _Bulut Bilişim Trendleri_
 
 > [Bulut Bilişim Trendleri ile ilgili 2022 rapor](https://www.flexera.com/blog/cloud/cloud-computing-trends-2022-state-of-the-cloud-report/)
 
+_Bulut Pazar Payları_
+
+> [Bulut Pazar Payları İle İlgili Rapor](https://kinsta.com/blog/cloud-market-share/)
+
 _**BULUTTA GÜVENLİK**_
 
 > "Cybersecurity Insiders" tarafından hazırlanan 2022 Bulut Güvenliği Raporu'na Aşağıdaki Link İle Ulaşabilirsiniz.

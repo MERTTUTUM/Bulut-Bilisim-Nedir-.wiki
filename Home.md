@@ -133,6 +133,10 @@ _Bulut Pazar Payları_
 
 > [Bulut Pazar Payları İle İlgili Rapor](https://kinsta.com/blog/cloud-market-share/)
 
+_Buluta Geçiş İstatistikleri_
+
+> [Buluta Geçiş İstatistikleri İle İlgili Rapor](https://info.flexera.com/CM-REPORT-State-of-the-Cloud)
+
 _**BULUTTA GÜVENLİK**_
 
 > "Cybersecurity Insiders" tarafından hazırlanan 2022 Bulut Güvenliği Raporu'na Aşağıdaki Link İle Ulaşabilirsiniz.
